@@ -19,6 +19,23 @@ permalink: /research/
   <a href="https://arxiv.org/pdf/2605.06818" target="_blank" rel="noopener noreferrer">here</a>.
 </p>
 
+
+<h2>Prediction of High-Risk Right Heart Catheterization Hemodynamics from a 12-Lead Electrocardiogram and Routine Clinical Data using a Multimodal Artificial Intelligence Model <span style="font-size: 0.75em; font-weight: normal; font-style: italic;">(Working Paper)</span></h2>
+
+<p><strong>Background and Aims:</strong> Right-heart catheterization (RHC) plays a critical role in identifying patients who are at high risk for decompensation, but is invasive and resource-intensive. Electrocardiograms (ECGs) are commonly available, noninvasive, and provide wide-ranging insights when analyzed by artificial intelligence (AI). We hypothesized that a multimodal AI model can be developed to predict severely abnormal RHC hemodynamics using 12-lead ECGs and routine clinical data.</p>
+
+<p><strong>Methods:</strong> We retrospectively analyzed 13,567 ECG-RHC pairs from 6,945 adult patients across the New York Presbyterian healthcare system (2015–2024). Severe hemodynamic abnormalities were defined as right atrial (RA) pressure &gt;15 mmHg, mean pulmonary artery (PA) pressure &gt;35 mmHg, pulmonary capillary wedge (PCW) pressure &gt;25 mmHg, or cardiac index &lt;2.0 L/min/m². Multimodal AI models were developed using ECG waveforms, automated ECG measurements, and electronic medical record (EMR) data, and were evaluated in a temporally held-out test set comprising the most recent 20% of ECG-RHC pairs.</p>
+
+<p><strong>Results:</strong> The best-performing model, CardioBoltzNet, achieved areas under the receiver operating characteristic curve (AUROCs) of 0.819 to 0.867 across individual hemodynamic parameters. For a “cardiogenic shock phenotype” (RA &gt;15 mmHg, PCW &gt;25 mmHg, cardiac index &lt;2.0), the model achieved an AUROC of 0.901 and area under the precision-recall curve (AUPRC) of 0.147, representing a 743% improvement over baseline.</p>
+
+<p><strong>Conclusions:</strong> A multimodal AI model analyzing ECG waveforms and routine clinical data discriminated severely abnormal hemodynamics with very good performance. After prospective validation, such models may help identify high-risk cardiac patients who require additional evaluation.</p>
+
+<p>
+  You can view the working paper
+  <a href="/files/Paper.docx.pdf" target="_blank" rel="noopener noreferrer">here</a>.
+</p>
+
+
 <h2>Foreclassing: From Forecasts to Decisions</h2>
 <p>Time series forecasts are widely used to inform decisions under uncertainty. In many applications, these decisions involve classifying a time series based on outcomes that have yet to be observed. In this paper, we introduce Foreclassing, a new machine learning problem in which the class label of a time series is defined as a function of its future observations. We provide a mathematical formulation of Foreclassing and establish several theoretical results characterizing the problem. These results describe how additional future information affects Bayes classification risk, provide bounds on the classification error of learned Foreclassing models, and demonstrate how future observations used during training can yield finite-sample improvements over conventional classifiers. To provide a benchmark for future research, we propose ForeClassNet, a family of neural network models that jointly perform forecasting and classification while accounting for uncertainty in future outcomes. We investigate a variety of model architectures and evaluate their performance against conventional time series classifiers and forecasting-then-classify approaches. Experiments on datasets spanning weather, energy, and finance demonstrate the potential of Foreclassing to improve classification performance, probabilistic prediction, and downstream decision-making. Together, these theoretical and empirical contributions establish a foundation for future research on Foreclassing.</p>
 
